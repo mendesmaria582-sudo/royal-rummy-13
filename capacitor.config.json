@@ -1,0 +1,13 @@
+{
+  "appId": "com.royalrummy.app",
+  "appName": "Royal Rummy 13",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "backgroundColor": "#041d14",
+    "allowMixedContent": true
+  }
+}

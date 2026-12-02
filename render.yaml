@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: royal-rummy-13
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev --no-audit --no-fund && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22.21.1"
+      - key: ENABLE_TUNNEL
+        value: "false"
