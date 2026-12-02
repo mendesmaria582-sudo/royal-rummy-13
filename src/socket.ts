@@ -4,7 +4,7 @@ const SERVER_STORAGE_KEY = 'royal_rummy_server_url_v1';
 const SESSION_KEY = 'royal_rummy_tab_session_v1';
 
 const DEFAULT_NATIVE_URL =
-  import.meta.env.VITE_SERVER_URL || 'https://story-department-finish-beef.trycloudflare.com';
+  import.meta.env.VITE_SERVER_URL || 'https://royal-rummy-13.onrender.com';
 
 interface CapacitorWindow extends Window {
   Capacitor?: {
